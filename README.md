@@ -1,42 +1,22 @@
-# Bubble Sort (Kabarcık Sıralama) - C
+# Kabarcık Sıralama (C)
 
-Bu proje, C dilinde kabarcık sıralama algoritmasını uygular. Algoritma yan yana duran sayıları karşılaştırır, yanlış sıradaysalar yer değiştirir ve liste sıralanana kadar geçişleri tekrarlar. Bir geçişte hiç değişiklik olmadıysa erken durur.
+Üç kısa örnek program:
 
-## Gereksinimler
+- `bubble_sort.c`: Sayıları küçükten büyüğe sıralar.
+- `bubble_sort_descending.c`: Sayıları büyükten küçüğe sıralar.
+- `bubble_sort_input.c`: Sayıları kullanıcıdan alıp küçükten büyüğe sıralar.
 
-C derleyicisi (örneğin GCC veya Clang). Harici kütüphane gerekmez.
+## Çalıştırma
 
-## Derleme ve çalıştırma
-
-Linux veya macOS:
+GCC ile örneğin şöyle derleyip çalıştırın:
 
 ```bash
-gcc -std=c99 -Wall -Wextra -o bubble_sort bubble_sort.c
+gcc bubble_sort.c -o bubble_sort
 ./bubble_sort
 ```
 
-Windows (MinGW GCC):
+Diğer örneklerde dosya adını değiştirin.
 
-```bash
-gcc -std=c99 -Wall -Wextra -o bubble_sort.exe bubble_sort.c
-bubble_sort.exe
-```
+## Basit açıklama
 
-Programın örnek çıktısı:
-
-```text
-Karışık sayılar: [1, 2, 4, 5, 8] - PASSED
-Zaten sıralı: [1, 2, 3, 4] - PASSED
-Tekrarlı sayılar: [1, 2, 2, 4, 4] - PASSED
-Negatif sayılar: [-3, -1, 0, 5] - PASSED
-```
-
-## Test durumları
-
-Programda dört test bulunur: karışık sayılar, önceden sıralı sayılar, tekrarlı değerler ve negatif sayılar. Her test sıralanmış sonucu beklenen diziyle karşılaştırır ve başarılıysa `PASSED` yazar.
-
-## Karmaşıklık
-
-- Ortalama ve en kötü durum: `O(n²)` karşılaştırma.
-- En iyi durum: `O(n)`; dizi zaten sıralıysa erken durur.
-- Ek alan: `O(1)`; sıralama yerinde yapılır.
+Yan yana olan iki sayı karşılaştırılır. Sıraları yanlışsa yerleri değiştirilir. Bu işlem liste sıralanana kadar tekrarlanır.
